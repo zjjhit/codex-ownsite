@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="个人开发者主页，用于沉淀学习记录、展示专项能力 Demo 与开放协作入口。"
+    />
+    <title>个人开发者主页</title>
+    <link rel="preload" as="image" href="assets/images/hero-workbench.png" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">dev</span>
+        <span>个人主页</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#notes">学习记录</a>
+        <a href="#demos">能力 Demo</a>
+        <a href="#stack">技术栈</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/images/hero-workbench.png"
+          alt="干净的开发者工作台，屏幕上有代码与原型界面"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Independent Developer · Learning Lab</p>
+          <h1 id="hero-title">把学习记录、工程实践和可验证 Demo 放到一个地方。</h1>
+          <p class="hero-copy">
+            这里可以作为你的公开个人主页，也可以逐步变成 AI、数据分析、自动化、Web
+            工具等专项能力的验证入口。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#demos">查看 Demo</a>
+            <a class="button button-secondary" href="#notes">最近学习</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section overview" aria-label="主页概览">
+        <div class="metric">
+          <strong>03</strong>
+          <span>能力方向</span>
+        </div>
+        <div class="metric">
+          <strong>06</strong>
+          <span>学习主题</span>
+        </div>
+        <div class="metric">
+          <strong>24/7</strong>
+          <span>云主机在线</span>
+        </div>
+        <div class="metric">
+          <strong>v0.1</strong>
+          <span>静态站起步</span>
+        </div>
+      </section>
+
+      <section class="section split" id="notes" aria-labelledby="notes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Learning Notes</p>
+          <h2 id="notes-title">学习记录</h2>
+          <p>
+            先用轻量卡片记录主题、状态和产出链接。后续可以把这里接成 Markdown
+            博客、Notion 同步、Git 仓库索引或后台 CMS。
+          </p>
+        </div>
+        <div class="list-panel">
+          <article class="note-item">
+            <time datetime="2026-06-19">2026-06-19</time>
+            <h3>云主机部署个人站</h3>
+            <p>Nginx 静态站、HTTPS、日志与基础安全配置。</p>
+          </article>
+          <article class="note-item">
+            <time datetime="2026-06-19">持续更新</time>
+            <h3>AI 工作流实践</h3>
+            <p>提示词、文档处理、数据抽取、自动化脚本与可复用模板。</p>
+          </article>
+          <article class="note-item">
+            <time datetime="2026-06-19">待补充</time>
+            <h3>Web 工具与可视化</h3>
+            <p>小型工具、图表、表格处理和交互式验证页面。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="demos" aria-labelledby="demos-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Capability Demos</p>
+          <h2 id="demos-title">专项能力 Demo</h2>
+          <p>每个 Demo 保持一个明确目标：输入、处理过程、输出结果都能被外部用户快速验证。</p>
+        </div>
+        <div class="demo-grid">
+          <article class="demo-card">
+            <div class="demo-kicker">AI 文档处理</div>
+            <h3>长文摘要与结构化提取</h3>
+            <p>上传或粘贴文本，输出摘要、行动项、表格字段和风险提示。</p>
+            <a href="#" aria-label="AI 文档处理 Demo 暂未上线">准备中</a>
+          </article>
+          <article class="demo-card">
+            <div class="demo-kicker">数据分析</div>
+            <h3>Excel / CSV 快速洞察</h3>
+            <p>读取业务表格，生成关键指标、异常点、趋势图和可复制结论。</p>
+            <a href="#" aria-label="数据分析 Demo 暂未上线">准备中</a>
+          </article>
+          <article class="demo-card">
+            <div class="demo-kicker">自动化工具</div>
+            <h3>重复任务脚本化</h3>
+            <p>把常见的文件整理、内容生成、格式转换沉淀为可运行工具。</p>
+            <a href="#" aria-label="自动化工具 Demo 暂未上线">准备中</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-band" id="stack" aria-labelledby="stack-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Current Stack</p>
+          <h2 id="stack-title">推荐起步架构</h2>
+          <p>当前版本是纯静态页面，适合第一天上线。等内容和 Demo 变多，再拆服务。</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-item">
+            <span>Frontend</span>
+            <strong>HTML + CSS + JS</strong>
+          </div>
+          <div class="stack-item">
+            <span>Server</span>
+            <strong>Nginx</strong>
+          </div>
+          <div class="stack-item">
+            <span>Deploy</span>
+            <strong>Git + rsync / scp</strong>
+          </div>
+          <div class="stack-item">
+            <span>Next</span>
+            <strong>Markdown / API / Docker</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">开放协作入口</h2>
+          <p>
+            你可以在这里放邮箱、GitHub、公众号、Demo 申请入口或服务说明。上线前把占位内容替换成真实信息即可。
+          </p>
+        </div>
+        <div class="contact-actions" aria-label="联系方式">
+          <a class="button button-primary" href="mailto:you@example.com">you@example.com</a>
+          <a class="button button-secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span data-year></span> 个人开发者主页</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
